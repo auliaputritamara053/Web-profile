@@ -1,0 +1,86 @@
+/* BODY */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, skyblue, hotpink);
+}
+
+/* HEADER */
+header {
+    background: skyblue;
+    color: white;
+    padding: 40px;
+    text-align: center;
+}
+
+/* NAVBAR */
+nav {
+    background: hotpink;
+    padding: 12px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* SECTION */
+section {
+    margin: 20px;
+    padding: 25px;
+    background: white;
+    border-radius: 12px;
+}
+
+h2 {
+    border-left: 5px solid #333;
+    padding-left: 10px;
+}
+
+/* LIST */
+ul li {
+    line-height: 1.7;
+}
+
+/* CONTACT INPUT */
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    margin-bottom: 10px;
+}
+
+/* BUTTON */
+button {
+    background: #222;
+    color: white;
+    padding: 10px 22px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #444;
+}
+
+/* MESSAGE BOX */
+#messageBox {
+    margin-top: 15px;
+    font-weight: bold;
+    color: green;
+    display: none;
+}
+
+/* FOOTER */
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
